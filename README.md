@@ -10,7 +10,7 @@
 
 在 DSH 左侧打开 **插件 → 添加插件**：
 
-- 填入本仓库地址 `https://github.com/Fengyuexuan333/dsh-reimbursement-organizer`（仓库是私有的，需要先有访问权限）；或
+- 填入本仓库地址 `https://github.com/Fengyuexuan333/dsh-reimbursement-organizer`；或
 - 下载或克隆仓库后，填入插件目录的绝对路径。
 
 安装后确认它已启用，左侧边栏就会出现「报销整理」。

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Reimbursement organizer">
+  <g fill="none" stroke="#2D8A75" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+    <path d="M10.5 6.5h15v23l-2.5-1.8-2.5 1.8-2.5-1.8-2.5 1.8-2.5-1.8-2.5 1.8z"/>
+    <path d="M14 12.2h8M14 16h8M14 19.8h4.2"/>
+  </g>
+  <circle cx="24.3" cy="23.6" r="4.8" fill="#E98A45"/>
+  <path d="m22 23.7 1.5 1.5 2.8-3" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+</svg>

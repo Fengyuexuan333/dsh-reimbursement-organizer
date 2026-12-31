@@ -1,0 +1,5 @@
+- insert:
+    - id: reimbursement-organizer
+      name: '@local/reimbursement-organizer'
+      config:
+        dataDir: '~/Documents/报销整理数据'

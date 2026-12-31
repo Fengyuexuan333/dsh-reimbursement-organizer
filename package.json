@@ -1,0 +1,42 @@
+{
+  "name": "@local/reimbursement-organizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Archives monthly reimbursement entries with files, persistent drafts, editing, incremental retrieval and undo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fengyuexuan333/dsh-reimbursement-organizer.git"
+  },
+  "homepage": "https://github.com/Fengyuexuan333/dsh-reimbursement-organizer#readme",
+  "bugs": {
+    "url": "https://github.com/Fengyuexuan333/dsh-reimbursement-organizer/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

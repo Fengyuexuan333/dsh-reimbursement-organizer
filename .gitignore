@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Never commit local reimbursement data
+报销整理数据/
+reimbursement-data/
